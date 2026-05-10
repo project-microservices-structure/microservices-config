@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/service_main
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+kafka:
+  brokers: localhost:9092
+  topics:
+    ia-events: ia-events
+    files-events: files-events
